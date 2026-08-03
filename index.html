@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kappa Tutoring — Math Tutoring (Sec 4-5 &amp; Cégep Calculus)</title>
-<meta name="description" content="1-on-1 math tutoring for Secondary 4-5 and Cégep Calculus 1 &amp; 2 with Kishan Patel — engineer, 20× Salesforce architect, and Concordia math TA. Book your free trial session today.">
+<title>Kappa Tutoring — Math Tutor in Laval &amp; Montreal (Sec 4-5 &amp; Cégep Calculus)</title>
+<meta name="description" content="1-on-1 math tutoring in Laval &amp; Montreal — Secondary 4-5 and Cégep Calculus 1 &amp; 2. In-person or online with Kishan Patel, Concordia math TA. First session free. / Tutorat de maths à Laval et Montréal.">
 <meta name="theme-color" content="#0f2a4a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Ctext x='32' y='46' font-size='40' font-weight='800' font-style='italic' text-anchor='middle' fill='%23e8b64c' font-family='Georgia,serif'%3EK%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -27,6 +27,12 @@ a{text-decoration:none;color:inherit;}
 .pulse{animation:pulse 2.4s infinite;}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,182,76,.5);}70%{box-shadow:0 0 0 14px rgba(232,182,76,0);}100%{box-shadow:0 0 0 0 rgba(232,182,76,0);}}
 @media(max-width:820px){.grid2{grid-template-columns:1fr!important;}.grid3{grid-template-columns:1fr!important;}.tgrid{grid-template-columns:repeat(2,1fr)!important;}.hero-h1{font-size:38px!important;}.hide-mobile{display:none!important;}}
+.langbtn{background:rgba(15,42,74,.07);color:var(--navy);border:1px solid var(--line);border-radius:20px;font-weight:800;font-size:13px;padding:7px 13px;cursor:pointer;transition:.15s;}
+.langbtn:hover{background:rgba(15,42,74,.13);}
+[data-fr]{display:none;}
+html[lang="fr"] [data-en]{display:none;}
+html[lang="fr"] [data-fr]{display:inline;}
+html[lang="fr"] [data-fr].blk{display:block;}
 </style>
 </head>
 <body>
@@ -39,34 +45,36 @@ a{text-decoration:none;color:inherit;}
       </span>
       <span style="font-weight:800;font-size:20px;letter-spacing:-.5px;color:var(--navy);">Kappa <span style="color:var(--gold);">Tutoring</span></span>
     </a>
-    <div style="display:flex;align-items:center;gap:18px;">
-      <a href="#results" style="font-weight:700;font-size:14px;color:var(--navy);">Results</a>
-      <a href="#book" class="btn-gold" style="padding:10px 20px;font-size:14px;">Book Free Trial →</a>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="#results" class="hide-mobile" style="font-weight:700;font-size:14px;color:var(--navy);"><span data-en>Results</span><span data-fr>Résultats</span></a>
+      <button class="langbtn" onclick="setLang(document.documentElement.lang==='fr'?'en':'fr')"><span data-en>FR</span><span data-fr>EN</span></button>
+      <a href="#book" class="btn-gold" style="padding:10px 20px;font-size:14px;"><span data-en>Book Free Trial →</span><span data-fr>Essai gratuit →</span></a>
     </div>
   </div>
 </header>
 
 <section id="top" style="background:linear-gradient(150deg,#0f2a4a 0%,#1e3a5f 60%,#254b73 100%);color:#fff;padding:70px 0 80px;position:relative;overflow:hidden;">
   <div class="wrap" style="text-align:center;position:relative;z-index:2;">
-    <h1 class="hero-h1" style="font-size:56px;line-height:1.05;font-weight:900;letter-spacing:-1.5px;margin-bottom:20px;">Struggling in class?<br><span style="color:var(--gold);">Let's fix that.</span></h1>
-    <p style="font-size:20px;opacity:.9;max-width:560px;margin:0 auto 36px;">1-on-1 tutoring that turns confusion into confidence. Your first session is <b style="color:var(--gold2);">100% free</b> — no card, no catch.</p>
+    <div style="display:inline-flex;align-items:center;gap:7px;background:rgba(232,182,76,.16);color:var(--gold2);padding:7px 16px;border-radius:30px;font-size:13px;font-weight:800;margin-bottom:22px;letter-spacing:.3px;">📍 <span data-en>Laval &amp; Montréal · In-person or online</span><span data-fr>Laval et Montréal · En personne ou en ligne</span></div>
+    <h1 class="hero-h1" style="font-size:56px;line-height:1.05;font-weight:900;letter-spacing:-1.5px;margin-bottom:20px;"><span data-en>Struggling in class?<br><span style="color:var(--gold);">Let's fix that.</span></span><span data-fr>Des difficultés en classe?<br><span style="color:var(--gold);">On règle ça.</span></span></h1>
+    <p style="font-size:20px;opacity:.9;max-width:580px;margin:0 auto 36px;"><span data-en>1-on-1 math tutoring in <b>Laval &amp; Montréal</b> that turns confusion into confidence. Your first session is <b style="color:var(--gold2);">100% free</b> — no card, no catch.</span><span data-fr>Tutorat de maths individuel à <b>Laval et Montréal</b> qui transforme la confusion en confiance. Ta première séance est <b style="color:var(--gold2);">100% gratuite</b> — sans carte, sans engagement.</span></p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:20px;">
-      <a href="#book" class="btn-gold pulse" style="padding:18px 40px;font-size:18px;">🎓 Book My Free Session</a>
+      <a href="#book" class="btn-gold pulse" style="padding:18px 40px;font-size:18px;"><span data-en>🎓 Book My Free Session</span><span data-fr>🎓 Réserver ma séance gratuite</span></a>
     </div>
-    <p style="font-size:14px;opacity:.7;">Takes 30 seconds · Spots limited each week</p>
+    <p style="font-size:14px;opacity:.7;"><span data-en>Takes 30 seconds · Serving Laval, Montréal &amp; the North Shore</span><span data-fr>30 secondes · Laval, Montréal et la Rive-Nord</span></p>
   </div>
 </section>
 <section style="padding:60px 0;background:#fff;">
   <div class="wrap">
     <div style="text-align:center;margin-bottom:44px;">
-      <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;">What I teach</div>
-      <h2 style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px;letter-spacing:-.5px;">Math, made clear</h2>
-      <p style="color:var(--muted);font-size:16px;margin-top:8px;">Specialized in high school &amp; Cégep math — the stuff most students dread.</p>
+      <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;"><span data-en>What I teach</span><span data-fr>Ce que j'enseigne</span></div>
+      <h2 style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px;letter-spacing:-.5px;"><span data-en>Math, made clear</span><span data-fr>Les maths, enfin claires</span></h2>
+      <p style="color:var(--muted);font-size:16px;margin-top:8px;"><span data-en>Following the Québec curriculum — Secondary &amp; Cégep math for Laval and Montréal students.</span><span data-fr>Selon le programme québécois — maths du secondaire et du cégep pour les élèves de Laval et Montréal.</span></p>
     </div>
     <div class="grid3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;">
-      <div style="border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;"><div style="font-size:36px;margin-bottom:12px;">📐</div><h3 style="color:var(--navy);font-size:19px;margin-bottom:8px;">Secondary 4 &amp; 5 Math</h3><p style="color:var(--muted);font-size:15px;">CST, TS &amp; SN sequences. Functions, trig, and exam-ready confidence.</p></div>
-      <div style="border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;"><div style="font-size:36px;margin-bottom:12px;">∫</div><h3 style="color:var(--navy);font-size:19px;margin-bottom:8px;">Cégep Calculus 1</h3><p style="color:var(--muted);font-size:15px;">Limits, derivatives, and applications. Build the foundation right.</p></div>
-      <div style="border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;"><div style="font-size:36px;margin-bottom:12px;">∑</div><h3 style="color:var(--navy);font-size:19px;margin-bottom:8px;">Cégep Calculus 2</h3><p style="color:var(--muted);font-size:15px;">Integrals, series, and techniques. Pass the course that trips everyone up.</p></div>
+      <div style="border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;"><div style="font-size:36px;margin-bottom:12px;">📐</div><h3 style="color:var(--navy);font-size:19px;margin-bottom:8px;"><span data-en>Secondary 4 &amp; 5 Math</span><span data-fr>Maths Secondaire 4 &amp; 5</span></h3><p style="color:var(--muted);font-size:15px;"><span data-en>CST, TS &amp; SN sequences. Functions, trig, and exam-ready confidence.</span><span data-fr>Séquences CST, TS et SN. Fonctions, trigo et confiance pour les examens.</span></p></div>
+      <div style="border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;"><div style="font-size:36px;margin-bottom:12px;">∫</div><h3 style="color:var(--navy);font-size:19px;margin-bottom:8px;"><span data-en>Cégep Calculus 1</span><span data-fr>Calcul différentiel (Cégep)</span></h3><p style="color:var(--muted);font-size:15px;"><span data-en>Limits, derivatives, and applications. Build the foundation right.</span><span data-fr>Limites, dérivées et applications. Bâtir des bases solides.</span></p></div>
+      <div style="border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;"><div style="font-size:36px;margin-bottom:12px;">∑</div><h3 style="color:var(--navy);font-size:19px;margin-bottom:8px;"><span data-en>Cégep Calculus 2</span><span data-fr>Calcul intégral (Cégep)</span></h3><p style="color:var(--muted);font-size:15px;"><span data-en>Integrals, series, and techniques. Pass the course that trips everyone up.</span><span data-fr>Intégrales, séries et techniques. Réussir le cours qui fait tomber tout le monde.</span></p></div>
     </div>
   </div>
 </section>
@@ -78,22 +86,30 @@ a{text-decoration:none;color:inherit;}
         <img src="kishan.jpg" alt="Kishan Patel" style="width:190px;height:190px;border-radius:50%;margin:0 auto;object-fit:cover;object-position:center top;display:block;box-shadow:0 14px 34px rgba(15,42,74,.25);">
       </div>
       <div>
-        <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;">About your tutor</div>
-        <h2 style="font-size:32px;font-weight:900;color:var(--navy);margin:8px 0 8px;letter-spacing:-.5px;">Hi, I'm Kishan</h2>
+        <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;"><span data-en>About your tutor</span><span data-fr>Votre tuteur</span></div>
+        <h2 style="font-size:32px;font-weight:900;color:var(--navy);margin:8px 0 8px;letter-spacing:-.5px;"><span data-en>Hi, I'm Kishan — based in Laval</span><span data-fr>Bonjour, moi c'est Kishan — basé à Laval</span></h2>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;">
           <span style="display:inline-flex;align-items:center;gap:6px;background:rgba(15,42,74,.07);color:var(--navy);padding:6px 13px;border-radius:20px;font-size:13px;font-weight:700;">🛠️ Engineer</span>
           <span style="display:inline-flex;align-items:center;gap:6px;background:rgba(15,42,74,.07);color:var(--navy);padding:6px 13px;border-radius:20px;font-size:13px;font-weight:700;">☁️ 20× Certified Salesforce Architect</span>
           <span style="display:inline-flex;align-items:center;gap:6px;background:rgba(15,42,74,.07);color:var(--navy);padding:6px 13px;border-radius:20px;font-size:13px;font-weight:700;">🎓 Concordia Math TA</span>
         </div>
-        <p style="color:#334155;font-size:17px;margin-bottom:16px;">
-          <!-- EDIT ME: tweak this bio to match your exact experience. -->
-          I'm an <b>engineer</b> and a <b>20×-certified Salesforce architect</b> — I've built enterprise systems across industry and consulting, and I've taught math at <b>Concordia</b> as a TA. These days I also work as a <b>plumber</b>, where math isn't theory — it's pressure, angles, and measurements that have to be right the first time. I've spent my career turning complicated problems into things that actually make sense.
+        <p class="blk" data-en style="color:#334155;font-size:17px;margin-bottom:16px;">
+          I'm a <b>Laval-based</b> tutor, an <b>engineer</b> and a <b>20×-certified Salesforce architect</b> — I've built enterprise systems across industry and consulting, and I've taught math at <b>Concordia</b> as a TA. These days I also work as a <b>plumber</b>, where math isn't theory — it's pressure, angles, and measurements that have to be right the first time. I've spent my career turning complicated problems into things that actually make sense.
         </p>
-        <p style="color:#334155;font-size:17px;margin-bottom:16px;">
-          Here's what makes me different: I don't just know math on paper — I <b>use it</b>. From engineering to the trades, I've seen where every formula actually shows up in the real world. So when a student asks “when will I ever use this?”, I don't give them a textbook line. I give them the truth. That's what turns “I'm bad at math” into “wait, I actually get this.”
+        <p class="blk" data-fr style="color:#334155;font-size:17px;margin-bottom:16px;">
+          Je suis un tuteur <b>basé à Laval</b>, <b>ingénieur</b> et <b>architecte Salesforce certifié 20×</b> — j'ai conçu des systèmes d'entreprise en industrie et en consultation, et j'ai enseigné les maths à <b>Concordia</b> comme auxiliaire. Je travaille aussi comme <b>plombier</b>, où les maths ne sont pas de la théorie — c'est la pression, les angles et des mesures qui doivent être exactes du premier coup.
         </p>
-        <p style="color:#334155;font-size:17px;margin-bottom:24px;">
-          I specialize in <b>Secondary 4 &amp; 5 math</b> and <b>Cégep Calculus 1 &amp; 2</b> — the exact courses that trip students up most. Every session has one goal: real confidence, and grades you can see.
+        <p class="blk" data-en style="color:#334155;font-size:17px;margin-bottom:16px;">
+          Here's what makes me different: I don't just know math on paper — I <b>use it</b>. From engineering to the trades, I've seen where every formula actually shows up in the real world. So when a student asks “when will I ever use this?”, I give them the truth — and that's what turns “I'm bad at math” into “wait, I actually get this.”
+        </p>
+        <p class="blk" data-fr style="color:#334155;font-size:17px;margin-bottom:16px;">
+          Ce qui me distingue: je ne connais pas les maths juste sur papier — je les <b>utilise</b>. De l'ingénierie aux métiers, j'ai vu où chaque formule sert vraiment dans la vraie vie. Alors quand un élève demande « à quoi ça sert? », je lui donne la vraie réponse — et c'est ça qui transforme « je suis nul en maths » en « attends, je comprends! ».
+        </p>
+        <p class="blk" data-en style="color:#334155;font-size:17px;margin-bottom:24px;">
+          I specialize in <b>Secondary 4 &amp; 5 math</b> and <b>Cégep Calculus 1 &amp; 2</b> — the exact courses that trip Laval &amp; Montréal students up most. Sessions run <b>in-person around Laval/Montréal or online</b>. One goal: real confidence, and grades you can see.
+        </p>
+        <p class="blk" data-fr style="color:#334155;font-size:17px;margin-bottom:24px;">
+          Je me spécialise en <b>maths de Secondaire 4 et 5</b> et en <b>Calcul 1 et 2 (cégep)</b> — précisément les cours qui font trébucher les élèves de Laval et Montréal. Les séances se donnent <b>en personne à Laval/Montréal ou en ligne</b>. Un seul but: de la vraie confiance et des notes qui montent.
         </p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;">
           <a href="https://ca.linkedin.com/in/kishan-patel-17b539156" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:9px;background:#0a66c2;color:#fff;padding:12px 22px;border-radius:10px;font-weight:700;font-size:15px;">
@@ -110,9 +126,9 @@ a{text-decoration:none;color:inherit;}
 <section style="padding:64px 0;background:var(--soft);">
   <div class="wrap">
     <div style="text-align:center;margin-bottom:34px;">
-      <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;">See me teach</div>
-      <h2 style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px;letter-spacing:-.5px;">Watch a real lesson</h2>
-      <p style="color:#64748b;font-size:16px;margin-top:8px;max-width:560px;margin-left:auto;margin-right:auto;">No script, no editing tricks — just me breaking down a tough problem step by step. This is exactly how our sessions run.</p>
+      <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;"><span data-en>See me teach</span><span data-fr>Voyez-moi enseigner</span></div>
+      <h2 style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px;letter-spacing:-.5px;"><span data-en>Watch a real lesson</span><span data-fr>Une vraie leçon</span></h2>
+      <p style="color:#64748b;font-size:16px;margin-top:8px;max-width:560px;margin-left:auto;margin-right:auto;"><span data-en>No script, no editing tricks — just me breaking down a tough problem step by step. This is exactly how our sessions run.</span><span data-fr>Sans script, sans montage — juste moi qui explique un problème difficile, étape par étape. C'est exactement comme se déroulent nos séances.</span></p>
     </div>
     <div style="max-width:820px;margin:0 auto;">
       <div style="position:relative;padding-bottom:56.25%;height:0;border-radius:16px;overflow:hidden;box-shadow:0 14px 40px rgba(15,42,74,.18);">
@@ -124,11 +140,11 @@ a{text-decoration:none;color:inherit;}
 <section id="results" style="padding:60px 0;background:#fff;scroll-margin-top:74px;">
   <div class="wrap">
     <div style="text-align:center;margin-bottom:40px;">
-      <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;">Real students, real wins</div>
-      <h2 style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px;letter-spacing:-.5px;">Don't take my word for it</h2>
+      <div style="color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;"><span data-en>Real students, real wins</span><span data-fr>De vrais élèves, de vrais résultats</span></div>
+      <h2 style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px;letter-spacing:-.5px;"><span data-en>Don't take my word for it</span><span data-fr>Ne me croyez pas sur parole</span></h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:36px;text-align:center;">
-      <div style="background:var(--soft);border-radius:14px;padding:22px;"><div style="font-size:34px;font-weight:900;color:var(--navy);">52→77%</div><div style="font-size:13px;color:#64748b;margin-top:4px;">student exam average</div></div>
+      <div style="background:var(--soft);border-radius:14px;padding:22px;"><div style="font-size:34px;font-weight:900;color:var(--navy);">52→77%</div><div style="font-size:13px;color:#64748b;margin-top:4px;"><span data-en>student exam average</span><span data-fr>moyenne d'examen d'un élève</span></div></div>
       <div style="background:var(--soft);border-radius:14px;padding:22px;"><div style="font-size:34px;font-weight:900;color:var(--navy);">96</div><div style="font-size:13px;color:#64748b;margin-top:4px;">on final exam</div></div>
       <div style="background:var(--soft);border-radius:14px;padding:22px;"><div style="font-size:34px;font-weight:900;color:var(--navy);">98</div><div style="font-size:13px;color:#64748b;margin-top:4px;">on final exam</div></div>
       <div style="background:var(--soft);border-radius:14px;padding:22px;"><div style="font-size:34px;font-weight:900;color:var(--navy);">92%</div><div style="font-size:13px;color:#64748b;margin-top:4px;">Cal 2 quiz</div></div>
@@ -153,25 +169,26 @@ a{text-decoration:none;color:inherit;}
       <a href="img/t9.jpg" target="_blank"><img src="img/t9.jpg" style="width:100%;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 4px 14px rgba(15,42,74,.08);"></a>
       <a href="img/t10.jpg" target="_blank"><img src="img/t10.jpg" style="width:100%;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 4px 14px rgba(15,42,74,.08);"></a>
     </div>
-    <p style="text-align:center;color:#94a3b8;font-size:13px;margin-top:14px;">Real messages from students &amp; parents. Tap any to enlarge.</p>
+    <p style="text-align:center;color:#94a3b8;font-size:13px;margin-top:14px;"><span data-en>Real messages from students &amp; parents in Laval &amp; Montréal. Tap any to enlarge.</span><span data-fr>De vrais messages d'élèves et de parents de Laval et Montréal. Touchez pour agrandir.</span></p>
   </div>
 </section>
 
 <section id="book" style="padding:74px 0;background:linear-gradient(150deg,#0f2a4a,#1e3a5f);color:#fff;">
   <div class="wrap" style="max-width:600px;text-align:center;">
-    <div style="display:inline-block;background:rgba(232,182,76,.16);color:var(--gold2);padding:7px 16px;border-radius:30px;font-size:13px;font-weight:700;margin-bottom:20px;">🎁 First session is FREE</div>
-    <h2 style="font-size:38px;font-weight:900;margin-bottom:12px;letter-spacing:-1px;">Ready to raise your grades?</h2>
-    <p style="opacity:.88;font-size:18px;margin-bottom:34px;">Fill this out and I'll personally reach out within 24 hours to book your free trial.</p>
+    <div style="display:inline-block;background:rgba(232,182,76,.16);color:var(--gold2);padding:7px 16px;border-radius:30px;font-size:13px;font-weight:700;margin-bottom:20px;"><span data-en>🎁 First session is FREE · Laval &amp; Montréal</span><span data-fr>🎁 Première séance GRATUITE · Laval et Montréal</span></div>
+    <h2 style="font-size:38px;font-weight:900;margin-bottom:12px;letter-spacing:-1px;"><span data-en>Ready to raise your grades?</span><span data-fr>Prêt à faire monter tes notes?</span></h2>
+    <p style="opacity:.88;font-size:18px;margin-bottom:34px;"><span data-en>Fill this out and I'll personally reach out within 24 hours to book your free trial — in-person around Laval/Montréal or online.</span><span data-fr>Remplis ça et je te contacte personnellement en moins de 24 h pour ta séance d'essai gratuite — en personne à Laval/Montréal ou en ligne.</span></p>
     <!-- LEAD FORM: submits to Formspree via AJAX; leads land in Kishan's inbox automatically. -->
     <form id="leadForm" action="https://formspree.io/f/xzdnnnee" method="POST" style="display:grid;gap:13px;text-align:left;">
-      <input name="name" required placeholder="Your name" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
-      <input name="email" required type="email" placeholder="Email address" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
-      <input name="phone" type="tel" placeholder="Phone / WhatsApp (optional)" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
-      <select name="subject" required style="padding:16px;border-radius:11px;border:none;font-size:16px;color:#333;"><option value="">What subject do you need?</option><option>Secondary 4-5 Math</option><option>Cégep Calculus 1</option><option>Cégep Calculus 2</option><option>Other math</option></select>
+      <input name="name" required data-ph-en="Your name" data-ph-fr="Ton nom" placeholder="Your name" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <input name="email" required type="email" data-ph-en="Email address" data-ph-fr="Adresse courriel" placeholder="Email address" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <input name="phone" type="tel" data-ph-en="Phone / WhatsApp (optional)" data-ph-fr="Téléphone / WhatsApp (optionnel)" placeholder="Phone / WhatsApp (optional)" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <input name="city" data-ph-en="Your city (e.g. Laval, Montréal)" data-ph-fr="Ta ville (ex. Laval, Montréal)" placeholder="Your city (e.g. Laval, Montréal)" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <select name="subject" required style="padding:16px;border-radius:11px;border:none;font-size:16px;color:#333;"><option value="" data-en>What subject do you need?</option><option value="" data-fr>Quelle matière?</option><option>Secondary 4-5 Math / Maths Sec 4-5</option><option>Cégep Calculus 1 / Calcul 1</option><option>Cégep Calculus 2 / Calcul 2</option><option data-en>Other math</option><option data-fr>Autre maths</option></select>
       <input type="hidden" name="_subject" value="New tutoring lead — Kappa Tutoring">
-      <button id="leadBtn" class="btn-gold" style="padding:18px;font-size:18px;margin-top:4px;">🎓 Claim My Free Session</button>
-      <p id="leadErr" style="display:none;font-size:14px;color:#ffb4b4;text-align:center;">Hmm, that didn't go through. Please try again, or reach me by WhatsApp below.</p>
-      <p style="font-size:13px;opacity:.65;text-align:center;">No payment required · No spam · Reply within 24h</p>
+      <button id="leadBtn" class="btn-gold" style="padding:18px;font-size:18px;margin-top:4px;"><span data-en>🎓 Claim My Free Session</span><span data-fr>🎓 Réserver ma séance gratuite</span></button>
+      <p id="leadErr" style="display:none;font-size:14px;color:#ffb4b4;text-align:center;"><span data-en>Hmm, that didn't go through. Please try again, or reach me by WhatsApp below.</span><span data-fr>Hmm, ça n'a pas fonctionné. Réessaie, ou écris-moi sur WhatsApp ci-dessous.</span></p>
+      <p style="font-size:13px;opacity:.65;text-align:center;"><span data-en>No payment required · No spam · Reply within 24h</span><span data-fr>Aucun paiement requis · Aucun spam · Réponse en 24 h</span></p>
     </form>
     <script>
       (function(){
@@ -202,8 +219,8 @@ a{text-decoration:none;color:inherit;}
         });
       })();
     </script>
-    <div id="thanks" style="display:none;background:rgba(232,182,76,.15);border:1px solid var(--gold);border-radius:14px;padding:32px;font-size:18px;">🎉 You're in! I'll reach out within 24 hours to book your free session. Check your email.</div>
-    <p style="margin-top:30px;font-size:15px;opacity:.85;margin-bottom:14px;">Or reach me right now — book, call, or message:</p>
+    <div id="thanks" style="display:none;background:rgba(232,182,76,.15);border:1px solid var(--gold);border-radius:14px;padding:32px;font-size:18px;"><span data-en>🎉 You're in! I'll reach out within 24 hours to book your free session. Check your email.</span><span data-fr>🎉 C'est fait! Je te contacte en moins de 24 h pour ta séance gratuite. Vérifie tes courriels.</span></div>
+    <p style="margin-top:30px;font-size:15px;opacity:.85;margin-bottom:14px;"><span data-en>Or reach me right now — book, call, or message:</span><span data-fr>Ou joins-moi tout de suite — appelle ou écris:</span></p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
       <a href="tel:+15149536243" style="display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);padding:13px 22px;border-radius:11px;font-weight:800;font-size:15px;">📞 Call / Text</a>
       <a href="https://wa.me/15149536243" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;padding:13px 22px;border-radius:11px;font-weight:700;font-size:15px;">💬 WhatsApp</a>
@@ -211,23 +228,38 @@ a{text-decoration:none;color:inherit;}
       <a href="https://www.instagram.com/kishan_07" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);color:#fff;padding:13px 22px;border-radius:11px;font-weight:700;font-size:15px;">📷 Instagram</a>
     </div>
     <div style="margin-top:24px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);">
-      <p style="font-size:14px;opacity:.8;">💳 Easy payment — Interac e-Transfer to <b style="color:var(--gold);">kishan.patel@consultationkp.ca</b> after your first session. No prepayment to start.</p>
+      <p style="font-size:14px;opacity:.8;"><span data-en>💳 Easy payment — Interac e-Transfer to <b style="color:var(--gold);">kishan.patel@consultationkp.ca</b> after your first session. No prepayment to start.</span><span data-fr>💳 Paiement facile — virement Interac à <b style="color:var(--gold);">kishan.patel@consultationkp.ca</b> après ta première séance. Aucun paiement d'avance.</span></p>
     </div>
   </div>
 </section>
 
-<footer style="background:#0a1f38;color:rgba(255,255,255,.65);padding:36px 0 104px;text-align:center;font-size:14px;">
+<footer style="background:#0a1f38;color:rgba(255,255,255,.65);padding:36px 0;text-align:center;font-size:14px;">
   <div class="wrap">
     <div style="font-weight:900;font-size:20px;color:#fff;margin-bottom:8px;">Kappa <span style="color:var(--gold);">Tutoring</span> 🎓</div>
-    <p style="margin-bottom:14px;">Grades up. Stress down.</p>
-    <p style="opacity:.5;">© 2026 Kappa Tutoring</p>
+    <p style="margin-bottom:8px;"><span data-en>Grades up. Stress down.</span><span data-fr>Des notes qui montent. Du stress qui descend.</span></p>
+    <p style="margin-bottom:14px;opacity:.75;font-size:13px;"><span data-en>Math tutoring in Laval, Montréal &amp; the North Shore · In-person or online</span><span data-fr>Tutorat de maths à Laval, Montréal et la Rive-Nord · En personne ou en ligne</span></p>
+    <p style="opacity:.5;">© 2026 Kappa Tutoring · Laval, QC</p>
   </div>
 </footer>
 
 <div style="position:fixed;bottom:0;left:0;right:0;background:#0f2a4a;box-shadow:0 -4px 20px rgba(0,0,0,.2);z-index:60;display:flex;gap:8px;padding:10px 12px;justify-content:center;">
-  <a href="#book" class="btn-gold" style="flex:1;max-width:200px;text-align:center;padding:14px;font-size:15px;">🎓 Book Free</a>
-  <a href="tel:+15149536243" style="flex:1;max-width:160px;text-align:center;background:#fff;color:var(--navy);padding:14px;border-radius:10px;font-weight:800;font-size:15px;">📞 Call</a>
+  <a href="#book" class="btn-gold" style="flex:1;max-width:200px;text-align:center;padding:14px;font-size:15px;"><span data-en>🎓 Book Free</span><span data-fr>🎓 Essai gratuit</span></a>
+  <a href="tel:+15149536243" style="flex:1;max-width:160px;text-align:center;background:#fff;color:var(--navy);padding:14px;border-radius:10px;font-weight:800;font-size:15px;"><span data-en>📞 Call</span><span data-fr>📞 Appeler</span></a>
   <a href="https://wa.me/15149536243" target="_blank" rel="noopener" style="flex:1;max-width:160px;text-align:center;background:#25d366;color:#fff;padding:14px;border-radius:10px;font-weight:800;font-size:15px;">💬 Chat</a>
 </div>
+<script>
+  function setLang(l){
+    document.documentElement.lang=l;
+    try{localStorage.setItem('kappaLang',l);}catch(e){}
+    document.querySelectorAll('[data-ph-en]').forEach(function(el){
+      el.placeholder=(l==='fr')?el.getAttribute('data-ph-fr'):el.getAttribute('data-ph-en');
+    });
+  }
+  (function(){
+    var saved=null;try{saved=localStorage.getItem('kappaLang');}catch(e){}
+    if(!saved){var nav=(navigator.language||'en').toLowerCase();saved=nav.indexOf('fr')===0?'fr':'en';}
+    setLang(saved);
+  })();
+</script>
 </body>
 </html>
