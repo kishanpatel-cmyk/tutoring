@@ -162,15 +162,46 @@ a{text-decoration:none;color:inherit;}
     <div style="display:inline-block;background:rgba(232,182,76,.16);color:var(--gold2);padding:7px 16px;border-radius:30px;font-size:13px;font-weight:700;margin-bottom:20px;">🎁 First session is FREE</div>
     <h2 style="font-size:38px;font-weight:900;margin-bottom:12px;letter-spacing:-1px;">Ready to raise your grades?</h2>
     <p style="opacity:.88;font-size:18px;margin-bottom:34px;">Fill this out and I'll personally reach out within 24 hours to book your free trial.</p>
-    <!-- LEAD FORM: opens a pre-filled email to kishan.patel@consultationkp.ca. To collect leads automatically instead, replace the onsubmit with a Formspree endpoint. -->
-    <form id="leadForm" onsubmit="event.preventDefault();var n=this.n.value,e=this.e.value,p=this.p.value,s=this.s.value;var body=encodeURIComponent('New tutoring request from the website:%0D%0A%0D%0AName: '+n+'%0D%0AEmail: '+e+'%0D%0APhone: '+p+'%0D%0ASubject: '+s);window.location.href='mailto:kishan.patel@consultationkp.ca?subject='+encodeURIComponent('New tutoring lead — '+n)+'&body='+body;this.style.display='none';document.getElementById('thanks').style.display='block';" style="display:grid;gap:13px;text-align:left;">
-      <input name="n" required placeholder="Your name" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
-      <input name="e" required type="email" placeholder="Email address" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
-      <input name="p" type="tel" placeholder="Phone / WhatsApp (optional)" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
-      <select name="s" required style="padding:16px;border-radius:11px;border:none;font-size:16px;color:#333;"><option value="">What subject do you need?</option><option>Secondary 4-5 Math</option><option>Cégep Calculus 1</option><option>Cégep Calculus 2</option><option>Other math</option></select>
-      <button class="btn-gold" style="padding:18px;font-size:18px;margin-top:4px;">🎓 Claim My Free Session</button>
+    <!-- LEAD FORM: submits to Formspree via AJAX; leads land in Kishan's inbox automatically. -->
+    <form id="leadForm" action="https://formspree.io/f/xzdnnnee" method="POST" style="display:grid;gap:13px;text-align:left;">
+      <input name="name" required placeholder="Your name" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <input name="email" required type="email" placeholder="Email address" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <input name="phone" type="tel" placeholder="Phone / WhatsApp (optional)" style="padding:16px;border-radius:11px;border:none;font-size:16px;">
+      <select name="subject" required style="padding:16px;border-radius:11px;border:none;font-size:16px;color:#333;"><option value="">What subject do you need?</option><option>Secondary 4-5 Math</option><option>Cégep Calculus 1</option><option>Cégep Calculus 2</option><option>Other math</option></select>
+      <input type="hidden" name="_subject" value="New tutoring lead — Kappa Tutoring">
+      <button id="leadBtn" class="btn-gold" style="padding:18px;font-size:18px;margin-top:4px;">🎓 Claim My Free Session</button>
+      <p id="leadErr" style="display:none;font-size:14px;color:#ffb4b4;text-align:center;">Hmm, that didn't go through. Please try again, or reach me by WhatsApp below.</p>
       <p style="font-size:13px;opacity:.65;text-align:center;">No payment required · No spam · Reply within 24h</p>
     </form>
+    <script>
+      (function(){
+        var f=document.getElementById('leadForm');
+        f.addEventListener('submit',function(ev){
+          ev.preventDefault();
+          var btn=document.getElementById('leadBtn');
+          var err=document.getElementById('leadErr');
+          err.style.display='none';
+          btn.disabled=true;btn.textContent='Sending…';
+          fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+            .then(function(r){
+              if(r.ok){
+                f.style.display='none';
+                document.getElementById('thanks').style.display='block';
+              }else{
+                r.json().then(function(d){
+                  err.textContent=(d&&d.errors&&d.errors.length)?d.errors.map(function(e){return e.message;}).join(', '):"Hmm, that didn't go through. Please try again, or reach me by WhatsApp below.";
+                }).catch(function(){});
+                err.style.display='block';
+                btn.disabled=false;btn.textContent='🎓 Claim My Free Session';
+              }
+            })
+            .catch(function(){
+              err.style.display='block';
+              btn.disabled=false;btn.textContent='🎓 Claim My Free Session';
+            });
+        });
+      })();
+    </script>
     <div id="thanks" style="display:none;background:rgba(232,182,76,.15);border:1px solid var(--gold);border-radius:14px;padding:32px;font-size:18px;">🎉 You're in! I'll reach out within 24 hours to book your free session. Check your email.</div>
     <p style="margin-top:30px;font-size:15px;opacity:.85;margin-bottom:14px;">Or reach me right now — book, call, or message:</p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
